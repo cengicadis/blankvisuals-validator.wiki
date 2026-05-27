@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 - **Cursor** with Agent mode enabled
