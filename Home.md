@@ -75,6 +75,7 @@ RUN-01: No VALIDATION.md — missing documented verify command
 Neither finding was obvious from manual review. Both fixed in under 5 minutes.
 
 ---
+<img width="1280" height="640" alt="Image" src="https://github.com/user-attachments/assets/c4c5bf70-d349-4288-9598-741c236623de" />
 
 *BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
 
