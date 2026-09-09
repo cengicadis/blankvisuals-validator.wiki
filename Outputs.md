@@ -39,7 +39,7 @@ Ordered list for all FAIL items — what to fix and how.
 ```
 BlankVisuals© Validator — doc-cleaner v1.0.0
 
-Framework:       FW-001 · v1.0.2 · registered 2026-05-20
+Framework:       FW-001 · v1.0.3 · registered 2026-05-20
 Confirmed at:    2026-05-26T17:45:00Z
 Method:          precise & verify
 Overall:         PASS with 3 minor warnings
@@ -57,7 +57,7 @@ Short Markdown block delivered in chat after the canvas is written.
 ```markdown
 ## BlankVisuals© Validator — [target name]
 
-**Framework:** FW-001 · v1.0.2 · registered 2026-05-20
+**Framework:** FW-001 · v1.0.3 · registered 2026-05-20
 **Confirmed:** 2026-05-26T17:45:00Z · precise & verify
 **Overall:** PASS with 3 minor warnings
 **Rules:** 18 pass · 0 fail · 3 warnings (of 21)
@@ -130,4 +130,4 @@ Previous canvas files are not overwritten — each run creates a new file.
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
