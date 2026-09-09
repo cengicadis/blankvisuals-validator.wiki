@@ -5,7 +5,7 @@ Evidence-backed validation for AI agents, Cursor skills, MCP orchestrations, sub
 | Field | Value |
 |-------|-------|
 | **Framework ID** | `FW-001` |
-| **Version** | `v1.0.2` |
+| **Version** | `v1.0.3` |
 | **Method** | `precise & verify` |
 | **License** | MIT |
 | **Repo** | [github.com/cengicadis/blankvisuals-validator](https://github.com/cengicadis/blankvisuals-validator) |
@@ -77,5 +77,5 @@ Neither finding was obvious from manual review. Both fixed in under 5 minutes.
 ---
 <img width="900" height="450" alt="Image" src="https://github.com/user-attachments/assets/c4c5bf70-d349-4288-9598-741c236623de" />
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
 
