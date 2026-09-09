@@ -91,4 +91,4 @@ All contributors are credited in release notes. Substantial contributions (new r
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
