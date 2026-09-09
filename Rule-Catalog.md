@@ -132,4 +132,4 @@ remediation: Change tools/doc-cleaner/chunker.py to tools/chunker.py in agent de
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
