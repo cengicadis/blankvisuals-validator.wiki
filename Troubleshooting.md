@@ -156,4 +156,4 @@ MCP rules activate only when the agent identifies the target as `mcp-orchestrati
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
