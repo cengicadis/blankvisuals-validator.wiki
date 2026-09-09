@@ -93,7 +93,7 @@ Validation confirmation is **never set before all evidence is collected**.
 ```bash
 cd ~/.cursor/skills/blankvisuals-validator
 bash scripts/verify.sh
-# Expected: OK: blankvisuals-validator v1.0.2 structure verify passed
+# Expected: OK: blankvisuals-validator v1.0.3 structure verify passed
 ```
 
 ---
@@ -107,4 +107,4 @@ bash scripts/verify.sh
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
