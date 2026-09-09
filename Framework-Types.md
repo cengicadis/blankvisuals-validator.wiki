@@ -134,4 +134,4 @@ If you don't state it, the agent classifies automatically based on file signals 
 
 ---
 
-*BlankVisuals© Validator · FW-001 · v1.0.2 · MIT*
+*BlankVisuals© Validator · FW-001 · v1.0.3 · MIT*
